@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Logs
+*.log
+*.jsonl
+
+# Runtime state
+state.json
+trade_log.jsonl
+bot_state.json
+
+# Screenshots / debug images
+*.png
+debug_*.png
+full_screenshot.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
